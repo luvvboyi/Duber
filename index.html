@@ -1,0 +1,672 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HORA DE FAZER GRANA - Prompts Poderosos e Ferramentas Grátis</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #fff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Efeitos futuristas */
+        .glow {
+            text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff;
+        }
+
+        .neon-border {
+            border: 2px solid #00f3ff;
+            box-shadow: 0 0 15px #00f3ff, inset 0 0 15px #00f3ff;
+        }
+
+        .neon-button {
+            background: linear-gradient(45deg, #00f3ff, #0062ff);
+            color: #000;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            margin: 20px 0;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 0 20px rgba(0, 243, 255, 0.7);
+            border: none;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .neon-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(0, 243, 255, 1);
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 30px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 3px solid #00f3ff;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff; }
+            50% { text-shadow: 0 0 20px #00f3ff, 0 0 30px #00f3ff, 0 0 40px #00f3ff; }
+            100% { text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff; }
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            color: #00f3ff;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            background: rgba(10, 10, 30, 0.8);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(5px);
+        }
+
+        .section-title {
+            color: #00f3ff;
+            font-size: 2.5rem;
+            margin-bottom: 25px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #00f3ff, transparent);
+        }
+
+        .prompt-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .prompt-card {
+            background: rgba(20, 20, 40, 0.9);
+            border-radius: 10px;
+            padding: 25px;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(0, 243, 255, 0.3);
+        }
+
+        .prompt-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(0, 243, 255, 0.1), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.6s;
+        }
+
+        .prompt-card:hover::before {
+            transform: translateX(100%);
+        }
+
+        .prompt-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 243, 255, 0.3);
+            border-color: #00f3ff;
+        }
+
+        .prompt-card h3 {
+            color: #00f3ff;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+        }
+
+        .prompt-card h3 i {
+            margin-right: 15px;
+            font-size: 1.8rem;
+        }
+
+        .prompt-text {
+            background: rgba(0, 0, 0, 0.4);
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 1rem;
+            margin-top: 15px;
+            border-left: 4px solid #00f3ff;
+            position: relative;
+        }
+
+        .prompt-text::before {
+            content: '>';
+            position: absolute;
+            left: -15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #00f3ff;
+            font-weight: bold;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .tool-card {
+            background: rgba(20, 20, 40, 0.9);
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(0, 243, 255, 0.3);
+        }
+
+        .tool-card:hover {
+            transform: scale(1.05);
+            background: rgba(30, 30, 60, 0.9);
+            box-shadow: 0 0 30px rgba(0, 243, 255, 0.5);
+            border-color: #00f3ff;
+        }
+
+        .tool-card i {
+            font-size: 3.5rem;
+            color: #00f3ff;
+            margin-bottom: 20px;
+            text-shadow: 0 0 15px rgba(0, 243, 255, 0.7);
+        }
+
+        .tool-card h3 {
+            color: #00f3ff;
+            margin-bottom: 15px;
+            font-size: 1.6rem;
+        }
+
+        .tutorial-steps {
+            counter-reset: step-counter;
+            margin-top: 25px;
+        }
+
+        .tutorial-step {
+            background: rgba(20, 20, 40, 0.9);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+            border-left: 5px solid #00f3ff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tutorial-step::before {
+            counter-increment: step-counter;
+            content: counter(step-counter);
+            background: linear-gradient(45deg, #00f3ff, #0062ff);
+            color: #000;
+            font-weight: bold;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            flex-shrink: 0;
+            font-size: 1.5rem;
+            box-shadow: 0 0 15px rgba(0, 243, 255, 0.7);
+        }
+
+        .tutorial-step h3 {
+            color: #00f3ff;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .tutorial-step p {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.9);
+            margin-top: 40px;
+            border-top: 3px solid #00f3ff;
+            position: relative;
+        }
+
+        .footer-title {
+            color: #00f3ff;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .disclaimer {
+            font-size: 1rem;
+            color: #aaa;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 25px;
+            border-top: 1px solid rgba(0, 243, 255, 0.3);
+        }
+
+        /* Efeitos de partículas */
+        .particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(0, 243, 255, 0.5);
+            box-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff;
+            animation: float 15s infinite linear;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-1000px) translateX(1000px) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            .subtitle {
+                font-size: 1.3rem;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .prompt-grid, .tools-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Animações de entrada */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section {
+            animation: fadeIn 1s ease-out;
+        }
+
+        .prompt-card, .tool-card {
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .prompt-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .prompt-card:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        .prompt-card:nth-child(4) {
+            animation-delay: 0.6s;
+        }
+
+        .prompt-card:nth-child(5) {
+            animation-delay: 0.8s;
+        }
+
+        .prompt-card:nth-child(6) {
+            animation-delay: 1s;
+        }
+
+        .tool-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .tool-card:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        .tool-card:nth-child(4) {
+            animation-delay: 0.6s;
+        }
+
+        .tool-card:nth-child(5) {
+            animation-delay: 0.8s;
+        }
+
+        .tool-card:nth-child(6) {
+            animation-delay: 1s;
+        }
+
+        .tool-card:nth-child(7) {
+            animation-delay: 1.2s;
+        }
+
+        .tool-card:nth-child(8) {
+            animation-delay: 1.4s;
+        }
+    </style>
+</head>
+<body>
+    <!-- Efeitos de partículas futuristas -->
+    <div class="particles" id="particles"></div>
+    
+    <header>
+        <div class="header-content">
+            <h1 class="glow">HORA DE FAZER GRANA</h1>
+            <p class="subtitle">PROMPTS PODEROSOS | FERRAMENTAS GRÁTIS | TUTORIAIS LUCRATIVOS</p>
+            <p>Transforme suas ideias em dinheiro com inteligência artificial e ferramentas futuristas</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <!-- Seção de Prompts Poderosos -->
+        <section class="section neon-border">
+            <h2 class="section-title glow"><i class="fas fa-bolt"></i> PROMPTS MAIS PODEROSOS DO MUNDO</h2>
+            
+            <div class="prompt-grid">
+                <div class="prompt-card">
+                    <h3><i class="fas fa-comment-dollar"></i> Prompt de Vendas</h3>
+                    <p>Use este prompt para criar copy de vendas irresistível:</p>
+                    <div class="prompt-text">
+                        "Você é um especialista em copywriting que já gerou milhões em vendas. Crie uma copy de vendas persuasiva para [PRODUTO/SERVIÇO] que utiliza o AIDA Framework (Attention, Interest, Desire, Action) e técnicas de escassez e urgência para maximizar conversões."
+                    </div>
+                </div>
+                
+                <div class="prompt-card">
+                    <h3><i class="fas fa-users"></i> Prompt de Manipulação Psicológica</h3>
+                    <p>Entenda e influencie comportamentos humanos:</p>
+                    <div class="prompt-text">
+                        "Explique como aplicar os princípios da psicologia da persuasão de Robert Cialdini (reciprocidade, escassez, autoridade, consistência, simpatia e prova social) em uma estratégia de marketing digital para aumentar taxas de conversão em 300%."
+                    </div>
+                </div>
+                
+                <div class="prompt-card">
+                    <h3><i class="fas fa-virus"></i> Prompt de Viralização no TikTok</h3>
+                    <p>Crie conteúdo que explode nas redes sociais:</p>
+                    <div class="prompt-text">
+                        "Você é um criador de conteúdo viral no TikTok. Desenvolva um roteiro de vídeo de 60 segundos sobre [TEMA] que utiliza técnicas de storytelling, elementos visuais impactantes, gatilhos emocionais e tendências atuais para garantir viralização."
+                    </div>
+                </div>
+                
+                <div class="prompt-card">
+                    <h3><i class="fas fa-chart-line"></i> Prompt de Otimização de Lucro</h3>
+                    <p>Maximize seus ganhos com estratégias inteligentes:</p>
+                    <div class="prompt-text">
+                        "Como um consultor de negócios especializado em otimização de lucros, analise meu modelo de negócio atual e sugira 5 estratégias práticas para dobrar meus lucros nos próximos 90 dias, considerando custos, precificação e escala."
+                    </div>
+                </div>
+                
+                <div class="prompt-card">
+                    <h3><i class="fas fa-lightbulb"></i> Prompt de Ideias de Negócios</h3>
+                    <p>Descubra oportunidades de mercado:</p>
+                    <div class="prompt-text">
+                        "Você é um especialista em empreendedorismo digital. Liste 10 ideias de negócios online que podem ser iniciadas com menos de R$ 500 e têm potencial para escalar para R$ 10.000/mês em 6 meses, considerando tendências atuais."
+                    </div>
+                </div>
+                
+                <div class="prompt-card">
+                    <h3><i class="fas fa-pen-fancy"></i> Prompt de Copywriting Persuasivo</h3>
+                    <p>Escreva textos que convencem e vendem:</p>
+                    <div class="prompt-text">
+                        "Como um copywriter de alto desempenho, escreva um e-mail de vendas para [PRODUTO] que utiliza storytelling emocional, benefícios transformadores e uma chamada para ação poderosa que aumenta as taxas de abertura em 200%."
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Ferramentas Grátis Incríveis -->
+        <section class="section neon-border">
+            <h2 class="section-title glow"><i class="fas fa-tools"></i> FERRAMENTAS GRÁTIS QUE DEVERIAM SER PAGAS</h2>
+            
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <i class="fas fa-video"></i>
+                    <h3>Veo3</h3>
+                    <p>Gerador de vídeos IA com qualidade profissional. Totalmente gratuito!</p>
+                </div>
+                
+                <div class="tool-card">
+                    <i class="fas fa-image"></i>
+                    <h3>Leonardo AI</h3>
+                    <p>Criação de imagens de alta qualidade com IA. Versão gratuita ilimitada.</p>
+                </div>
+                
+                <div class="tool-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Canva Pro</h3>
+                    <p>Design gráfico profissional com recursos premium gratuitos.</p>
+                </div>
+                
+                <div class="tool-card">
+                    <i class="fas fa-chart-pie"></i>
+                    <h3>Google Analytics</h3>
+                    <p>Análise avançada de tráfego e comportamento do usuário.</p>
+                </div>
+                
+                <div class="tool-card">
+                    <i class="fas fa-search"></i>
+                    <h3>SEO Minion</h3>
+                    <p>Ferramenta completa de SEO para otimização de sites.</p>
+                </div>
+                
+                <div class="tool-card">
+                    <i class="fas fa-hashtag"></i>
+                    <h3>Hashtagify</h3>
+                    <p>Pesquisa de hashtags e análise de tendências nas redes sociais.</p>
+                </div>
+                
+                <div class="tool-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>Descript</h3>
+                    <p>Edição de áudio e vídeo com transcrição automática gratuita.</p>
+                </div>
+                
+                <div class="tool-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Mailchimp</h3>
+                    <p>Marketing por e-mail com até 10.000 contatos gratuitos.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Tutorial Veo3 -->
+        <section class="section neon-border">
+            <h2 class="section-title glow"><i class="fas fa-graduation-cap"></i> TUTORIAL: COMO USAR O VEO3 GRÁTIS PARA SEMPRE</h2>
+            
+            <div class="tutorial-steps">
+                <div class="tutorial-step">
+                    <div>
+                        <h3>Acesse o Site</h3>
+                        <p>Vá para <strong>veo3.ai</strong> no seu navegador (Chrome recomendado)</p>
+                    </div>
+                </div>
+                
+                <div class="tutorial-step">
+                    <div>
+                        <h3>Crie uma Conta Gratuita</h3>
+                        <p>Clique em "Sign Up" e registre-se com seu e-mail. Confirme no link enviado.</p>
+                    </div>
+                </div>
+                
+                <div class="tutorial-step">
+                    <div>
+                        <h3>Explore o Dashboard</h3>
+                        <p>Familiarize-se com a interface. O plano gratuito oferece 5 minutos de vídeo por mês.</p>
+                    </div>
+                </div>
+                
+                <div class="tutorial-step">
+                    <div>
+                        <h3>Escreva um Prompt Poderoso</h3>
+                        <p>Use um dos prompts da nossa seção anterior para criar um roteiro de vídeo impactante.</p>
+                    </div>
+                </div>
+                
+                <div class="tutorial-step">
+                    <div>
+                        <h3>Gere o Vídeo</h3>
+                        <p>Clique em "Create Video" e aguarde o processamento. A IA criará automaticamente.</p>
+                    </div>
+                </div>
+                
+                <div class="tutorial-step">
+                    <div>
+                        <h3>Edite e Personalize</h3>
+                        <p>Utilize as ferramentas de edição para ajustar texto, imagens e música do vídeo.</p>
+                    </div>
+                </div>
+                
+                <div class="tutorial-step">
+                    <div>
+                        <h3>Exporte Gratuitamente</h3>
+                        <p>Baixe o vídeo em alta qualidade sem marca d'água. O plano gratuito permite isso!</p>
+                    </div>
+                </div>
+                
+                <div class="tutorial-step">
+                    <div>
+                        <h3>Dicas para Maximizar</h3>
+                        <p>Combine com outros prompts de viralização e use ferramentas como Canva para thumbnails.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção de Call to Action -->
+        <section class="section neon-border" style="text-align: center;">
+            <h2 class="section-title glow"><i class="fas fa-rocket"></i> PRONTO PARA FAZER GRANA?</h2>
+            <p style="font-size: 1.5rem; margin-bottom: 25px;">Comece agora mesmo com essas ferramentas e prompts poderosos!</p>
+            <button class="neon-button">COMEÇAR AGORA</button>
+        </section>
+    </div>
+    
+    <footer>
+        <h3 class="footer-title glow">TRANSFORME SUAS IDEIAS EM DINHEIRO</h3>
+        <p>© 2023 HORA DE FAZER GRANA - Todos os direitos reservados</p>
+        <p class="disclaimer">Este site é para fins educacionais. Os prompts e ferramentas apresentados são exemplos de como utilizar inteligência artificial para fins comerciais. Sempre verifique os termos de uso das plataformas mencionadas.</p>
+    </footer>
+
+    <script>
+        // Criar partículas futuristas
+        document.addEventListener('DOMContentLoaded', function() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Tamanho aleatório
+                const size = Math.random() * 10 + 2;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Posição aleatória
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Velocidade aleatória
+                const duration = Math.random() * 20 + 10;
+                particle.style.animationDuration = `${duration}s`;
+                
+                // Atraso aleatório
+                const delay = Math.random() * 5;
+                particle.style.animationDelay = `${delay}s`;
+                
+                particlesContainer.appendChild(particle);
+            }
+            
+            // Efeito de hover nos botões
+            const buttons = document.querySelectorAll('.neon-button');
+            buttons.forEach(button => {
+                button.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.1)';
+                });
+                
+                button.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
